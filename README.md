@@ -51,4 +51,11 @@ These are personal study notes, not affiliated with or endorsed by AWS. AWS chan
 
 ## Made by
 
-Made by [Shubham Chaudhary](https://shubhamworks.vercel.app/).
+AWS Cloud Practitioner study notes is a **Shubham Works** project, made by [Shubham Chaudhary](https://shubhamworks.vercel.app/).
+
+Also:
+
+- [Git, Drawn Out](https://git-drawn-out.vercel.app/): a visual field guide to Git
+- [CloudPrep](https://aws-cloud-prepare.vercel.app/): practice exams for three AWS certifications
+- [Frontend Interview Prep](https://frontend-interview-prepare.vercel.app/): frontend interview questions with answers
+- [All projects](https://shubhamworks.vercel.app/projects)
